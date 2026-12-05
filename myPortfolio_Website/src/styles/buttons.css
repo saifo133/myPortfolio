@@ -1,0 +1,78 @@
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 11px 22px;
+  overflow: hidden;
+  border: 1.5px solid var(--blue);
+  border-radius: 10px;
+  background: var(--blue);
+  color: #fff;
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+}
+
+.btn.ghost {
+  background: transparent;
+  color: var(--blue);
+}
+
+.hero .btn.ghost,
+.dark .btn.ghost {
+  border-color: #ffffff80;
+  color: #fff;
+}
+
+.card .btn {
+  margin-top: auto;
+}
+
+.ways .btn {
+  justify-content: flex-start;
+}
+
+.btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -60%;
+  width: 40%;
+  background: linear-gradient(100deg, transparent, #5ee0c066, transparent);
+  transform: skewX(-20deg);
+  pointer-events: none;
+}
+
+.btn:hover::before,
+.btn:focus-visible::before {
+  left: 130%;
+  transition: left 0.6s;
+}
+
+.btn:hover {
+  filter: brightness(1.12);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px #2457d655;
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.btn .i {
+  transition: transform 0.2s;
+}
+
+.btn:hover .i {
+  transform: scale(1.2);
+}

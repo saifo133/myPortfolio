@@ -1,0 +1,117 @@
+.exp {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  align-items: start;
+  gap: 24px;
+}
+
+[role="tablist"] {
+  display: grid;
+  gap: 10px;
+}
+
+[role="tab"] {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+[role="tab"] small {
+  display: block;
+  color: var(--muted);
+}
+
+[role="tab"][aria-selected="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fff;
+}
+
+[aria-selected="true"] small {
+  color: var(--mint);
+}
+
+.panel {
+  display: none;
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+}
+
+.panel.on {
+  display: block;
+}
+
+dl {
+  margin: 20px 0;
+}
+
+dl div {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 16px;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+
+dt {
+  color: var(--blue);
+  font-weight: 600;
+}
+
+.edu {
+  margin-top: 24px;
+  padding-inline-start: 18px;
+  border-inline-start: 4px solid var(--blue);
+}
+
+.panel dl div {
+  position: relative;
+  padding-inline: 14px;
+  border-radius: 10px;
+  transition: background 0.25s, transform 0.25s, box-shadow 0.25s;
+}
+
+.panel dl div::before {
+  content: "";
+  position: absolute;
+  inset-block: 10px;
+  inset-inline-start: 0;
+  width: 4px;
+  border-radius: 4px;
+  background: var(--mint);
+  transform: scaleY(0);
+  transition: transform 0.25s;
+}
+
+.panel dl div:hover {
+  background: #2457d612;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px #0a142226;
+}
+
+.panel dl div:hover::before {
+  transform: scaleY(1);
+}
+
+.panel dt {
+  transition: font-size 0.25s;
+}
+
+.panel dl div:hover dt {
+  font-size: 1.08em;
+}
+
+[data-theme="dark"] .panel dl div:hover {
+  background: #5ee0c014;
+  box-shadow: 0 10px 22px #0006;
+}

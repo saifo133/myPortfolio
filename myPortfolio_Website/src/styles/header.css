@@ -1,0 +1,50 @@
+header {
+  position: fixed;
+  top: 0;
+  inset-inline: 0;
+  z-index: 10;
+  background: rgba(10, 20, 34, 0.88);
+  backdrop-filter: blur(8px);
+  color: #fff;
+}
+
+header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 60px;
+}
+
+header strong {
+  white-space: nowrap;
+}
+
+header nav {
+  display: flex;
+  min-width: 0;
+  gap: 20px;
+  padding: 6px 0;
+  overflow-x: auto;
+  white-space: nowrap;
+  font-size: 0.92rem;
+}
+
+nav a:hover {
+  color: var(--mint);
+}
+
+.lang {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border: 1px solid #fff6;
+  border-radius: 8px;
+  background: none;
+  color: #fff;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}

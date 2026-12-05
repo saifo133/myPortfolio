@@ -1,0 +1,48 @@
+/* Dark Theme Overrides */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0f1b2e;
+  --card: #16253d;
+  --text: #e6edf7;
+  --muted: #a9b8cc;
+  --line: #2a3c59;
+}
+
+[data-theme="dark"] .stat b,
+[data-theme="dark"] dt,
+[data-theme="dark"] .card > .i {
+  color: #8ab0ff;
+}
+
+[data-theme="dark"] .card .btn.ghost {
+  border-color: #8ab0ff;
+  color: #8ab0ff;
+}
+
+[data-theme="dark"] [role="tab"][aria-selected="true"] {
+  border-color: var(--mint);
+}
+
+[data-theme="dark"] .edu {
+  border-color: #8ab0ff;
+}
+
+/* Header Tools & Theme Toggle */
+.tools {
+  display: flex;
+  flex: none;
+  gap: 8px;
+}
+
+.theme {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 34px;
+  border: 1px solid #fff6;
+  border-radius: 8px;
+  background: none;
+  color: #fff;
+  cursor: pointer;
+}

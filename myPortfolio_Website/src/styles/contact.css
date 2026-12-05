@@ -1,0 +1,32 @@
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.ways {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+}
+
+form {
+  display: grid;
+  gap: 12px;
+}
+
+label {
+  display: grid;
+  gap: 4px;
+  font-size: 0.9rem;
+}
+
+input,
+textarea {
+  padding: 11px 14px;
+  border: 1px solid #ffffff40;
+  border-radius: 10px;
+  background: #ffffff0d;
+  color: #fff;
+  font: inherit;
+}

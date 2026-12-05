@@ -1,0 +1,26 @@
+footer {
+  padding: 36px 0;
+  background: #060d17;
+  color: #a9b8cc;
+  text-align: center;
+}
+
+footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 26px;
+  margin-bottom: 22px;
+  color: #fff;
+}
+
+.copy {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  padding-top: 20px;
+  border-top: 1px solid #ffffff1f;
+}
